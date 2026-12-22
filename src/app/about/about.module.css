@@ -1,0 +1,294 @@
+.page {
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+.content {
+  width: 95%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px 20px 40px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.back {
+  display: flex;
+  padding: 8px;
+}
+
+.spacer {
+  width: 32px;
+}
+
+.mainTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f1f5f9;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.heroIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  border: 2px solid #334155;
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.3);
+}
+
+.heroTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 8px;
+}
+
+.heroSubtitle {
+  font-size: 16px;
+  color: #94a3b8;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 16px;
+}
+
+.paragraph {
+  font-size: 15px;
+  line-height: 24px;
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.paragraph b,
+.benefits b {
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.card {
+  display: flex;
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid #334155;
+}
+
+.teamIcon,
+.featureIcon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #0f172a;
+  margin-right: 16px;
+}
+
+.teamIcon {
+  width: 52px;
+  height: 52px;
+  font-size: 26px;
+  border: 2px solid #60a5fa;
+}
+
+.featureIcon {
+  width: 48px;
+  height: 48px;
+  font-size: 24px;
+}
+
+.cardBody {
+  flex: 1;
+}
+
+.teamRole {
+  font-size: 16px;
+  font-weight: 700;
+  color: #60a5fa;
+  margin-bottom: 8px;
+}
+
+.featureTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 6px;
+}
+
+.cardText {
+  font-size: 14px;
+  line-height: 20px;
+  color: #94a3b8;
+}
+
+.benefits {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 22px;
+  color: #cbd5e1;
+}
+
+.benefits li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #60a5fa;
+  font-size: 20px;
+}
+
+.example {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #334155;
+}
+
+.exampleLabel {
+  font-size: 14px;
+  font-weight: 700;
+  color: #60a5fa;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.exampleText {
+  font-size: 15px;
+  line-height: 22px;
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background: #334155;
+  margin: 16px 0;
+}
+
+.exampleNote {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(251, 191, 36, 0.1);
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 18px;
+  color: #fbbf24;
+}
+
+.linkCard {
+  display: flex;
+  align-items: center;
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid #334155;
+  text-decoration: none;
+}
+
+.linkBody {
+  display: flex;
+  flex-direction: column;
+  margin-left: 12px;
+}
+
+.linkTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #60a5fa;
+  margin-bottom: 4px;
+}
+
+.linkUrl {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.love {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 0;
+  margin-top: 16px;
+  text-align: center;
+}
+
+.heart {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  font-size: 30px;
+}
+
+.loveText {
+  font-size: 18px;
+  color: #e2e8f0;
+  margin-bottom: 6px;
+}
+
+.teamName {
+  font-weight: 700;
+  color: #60a5fa;
+}
+
+.loveSub {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #60a5fa;
+  padding: 16px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}

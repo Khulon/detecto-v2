@@ -4,7 +4,7 @@ import { CookieConsent } from "@/components/CookieConsent";
 import { AdSense } from "@/components/AdSense";
 import "./globals.css";
 
-export const SITE_URL = "https://detecto.net";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

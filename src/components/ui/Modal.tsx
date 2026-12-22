@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { useBrowserValue } from "@/lib/client/hooks";
 import styles from "./Modal.module.css";
 
 type Props = {
@@ -12,19 +13,22 @@ type Props = {
   /** Overlay colour; the original used a few different darknesses. */
   overlay?: string;
   className?: string;
+  /** Render in place instead of in a portal, so the server can render it too. */
+  inline?: boolean;
 };
 
 /** Fading overlay dialog. Escape and overlay clicks close it. */
-export function Modal({ open, onClose, children, label, overlay, className }: Props) {
+export function Modal({ open, onClose, children, label, overlay, className, inline }: Props) {
   const ref = useRef<HTMLDivElement>(null);
+  const inBrowser = useBrowserValue(() => true, false);
 
   useEffect(() => {
     if (!open) return;
     const prev = document.activeElement as HTMLElement | null;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     document.addEventListener("keydown", onKey);
-    const first = ref.current?.querySelector<HTMLElement>("button, [href], input");
-    first?.focus({ preventScroll: true });
+    // Focus the dialog itself so Tab moves into it without a focus ring on open.
+    ref.current?.focus({ preventScroll: true });
     const { overflow } = document.body.style;
     document.body.style.overflow = "hidden";
     return () => {
@@ -34,19 +38,19 @@ export function Modal({ open, onClose, children, label, overlay, className }: Pr
     };
   }, [open, onClose]);
 
-  if (!open) return null;
-  return createPortal(
+  if (!open || (!inline && !inBrowser)) return null;
+  const dialog = (
     <div
       className={styles.overlay}
       style={overlay ? { background: overlay } : undefined}
       onMouseDown={(e) => e.target === e.currentTarget && onClose()}
     >
-      <div ref={ref} role="dialog" aria-modal="true" aria-label={label} className={className}>
+      <div ref={ref} role="dialog" aria-modal="true" aria-label={label} tabIndex={-1} className={`${styles.dialog} ${className ?? ""}`}>
         {children}
       </div>
-    </div>,
-    document.body,
+    </div>
   );
+  return inline ? dialog : createPortal(dialog, document.body);
 }
 
 type PromptProps = {

@@ -80,3 +80,7 @@
   background: #ff6b35;
   border-color: #e88b60;
 }
+
+.dialog:focus {
+  outline: none;
+}

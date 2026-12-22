@@ -5,9 +5,9 @@ import { Dial } from "@/components/game/Dial";
 import { Modal } from "@/components/ui/Modal";
 import styles from "./HowToPlayModal.module.css";
 
-export function HowToPlayModal({ open, onClose }: { open: boolean; onClose: () => void }) {
+export function HowToPlayModal({ open, onClose, inline }: { open: boolean; onClose: () => void; inline?: boolean }) {
   return (
-    <Modal open={open} onClose={onClose} label="How to Play" className={styles.modal}>
+    <Modal open={open} onClose={onClose} label="How to Play" className={styles.modal} inline={inline}>
       <div className={styles.header}>
         <h2 className={styles.title}>How to Play</h2>
         <p className={styles.subtitle}>Solve mysteries by asking yes/no questions</p>
