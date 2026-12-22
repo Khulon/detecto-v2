@@ -1,7 +1,7 @@
+import { Suspense } from "react";
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
-import { CookieConsent } from "@/components/CookieConsent";
-import { AdSense } from "@/components/AdSense";
+import { PublicExtras } from "@/components/PublicExtras";
 import "./globals.css";
 
 import { SITE_URL } from "@/lib/site";
@@ -57,8 +57,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} />
         {children}
-        <CookieConsent />
-        <AdSense />
+        <Suspense fallback={null}>
+          <PublicExtras />
+        </Suspense>
         <Analytics />
       </body>
     </html>
