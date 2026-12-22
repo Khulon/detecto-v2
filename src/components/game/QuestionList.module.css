@@ -1,0 +1,129 @@
+.container {
+  margin-bottom: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  letter-spacing: 1.5px;
+}
+
+.sort {
+  background: var(--border);
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  margin: 0 0 12px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--blue-light);
+  letter-spacing: 0.5px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  background: var(--bg);
+  padding: 16px;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  margin-bottom: 10px;
+}
+
+.text {
+  color: var(--text);
+  font-size: 15px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.metaLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+}
+
+.hintButton {
+  width: 44px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  background: #475569;
+  font-size: 16px;
+}
+
+.dialWrap {
+  position: relative;
+}
+
+.dial {
+  background: var(--border);
+  padding: 2px 6px;
+  border-radius: 8px;
+}
+
+.tooltip {
+  position: absolute;
+  top: 0;
+  right: 50px;
+  z-index: 1000;
+  background: var(--surface);
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hintSpace {
+  margin: 15px 0 -10px;
+}
+
+.hint {
+  color: var(--text-muted);
+  font-size: 13px;
+  font-style: italic;
+  margin-bottom: 10px;
+  line-height: 18px;
+}
+
+.disclaimer {
+  text-align: center;
+  color: #7d8b9e;
+  font-size: 13px;
+  margin: 5px 0 -15px;
+  line-height: 18px;
+}

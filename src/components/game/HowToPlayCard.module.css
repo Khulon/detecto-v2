@@ -1,0 +1,86 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 3px solid var(--border);
+  background: var(--surface);
+}
+.titleRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+.qmark {
+  width: 25px;
+  height: 25px;
+  border-radius: 14px;
+  border: 2px solid #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  color: #fff;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 16px;
+}
+.title {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--text-strong);
+  letter-spacing: 0.5px;
+}
+.text {
+  font-size: 15px;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 12px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.bar {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 25px;
+  margin: 0 3px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+  background: #1e2944;
+  overflow: hidden;
+  vertical-align: middle;
+}
+.barFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 60%;
+  background: #64748b;
+  opacity: 0.3;
+  border-radius: 10px;
+}
+.barText {
+  position: relative;
+  font-size: 9px;
+  font-weight: 600;
+  color: #aab5c3;
+  letter-spacing: 0.2px;
+}
+.bulb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  margin: 0 3px;
+  border-radius: 5px;
+  background: rgba(96, 165, 250, 0.15);
+  vertical-align: middle;
+}

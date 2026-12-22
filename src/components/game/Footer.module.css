@@ -1,0 +1,34 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+.info,
+.copyright {
+  color: var(--text-muted);
+  font-size: 13px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  padding: 0 20px;
+  font-size: 13px;
+}
+.links a {
+  color: var(--text-muted);
+  padding: 4px 8px;
+}
+.links a:hover {
+  color: var(--text-soft);
+}
+.links span {
+  color: var(--text-faint);
+  padding: 0 4px;
+}

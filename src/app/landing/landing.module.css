@@ -1,0 +1,278 @@
+.page {
+  min-height: 100dvh;
+  background: var(--bg);
+}
+.nav {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  height: 60px;
+  padding: 0 24px;
+  background: var(--bg);
+  border-bottom: 1px solid rgba(71, 85, 105, 0.3);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-soft);
+  letter-spacing: 0.5px;
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100dvh - 60px);
+  padding: 24px;
+}
+.iconRow {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  height: 120px;
+  margin-bottom: 17px;
+}
+.mascot {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+.bubble {
+  position: absolute;
+  right: -135px;
+  top: 50%;
+  margin-top: -55px;
+  max-width: 140px;
+  padding: 12px 16px;
+  border-radius: 20px;
+  background: #f8fafc;
+  transition: transform 0.15s ease;
+}
+.bubble:hover {
+  transform: scale(1.02);
+}
+.bubble::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  margin-top: -10px;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-right: 12px solid #f8fafc;
+}
+.bubbleTitle {
+  display: block;
+  color: var(--surface);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 2px;
+  letter-spacing: 0.2px;
+}
+.bubbleSub {
+  display: block;
+  color: var(--text-faint);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+.title {
+  font-size: 48px;
+  font-weight: 900;
+  color: var(--text-strong);
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 4px 12px rgba(59, 130, 246, 0.5);
+}
+.description {
+  font-size: 18px;
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 20px;
+  line-height: 28px;
+  max-width: 500px;
+  font-weight: 600;
+}
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 520px;
+  padding: 24px;
+  margin-bottom: 25px;
+  border-radius: 16px;
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(71, 85, 105, 0.5);
+}
+.notesTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-soft);
+  line-height: 20px;
+  font-weight: 500;
+}
+.noteIcon {
+  font-size: 16px;
+  margin-top: 2px;
+}
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.play {
+  padding: 18px 48px;
+  border-radius: 25px;
+  background: var(--blue);
+  border: 2px solid var(--blue-light);
+  box-shadow: 0 6px 12px rgba(59, 130, 246, 0.4);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+.instagram {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 20px;
+  background: #6349d5;
+  border: 2px solid #908bfa;
+  box-shadow: 0 6px 12px rgba(85, 78, 175, 0.4);
+}
+.seo {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  background: var(--surface);
+}
+.seoInner {
+  width: 100%;
+  max-width: 1100px;
+}
+.seoTitle {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-strong);
+  margin-bottom: 16px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+.seoSubtitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--blue);
+  margin: 56px 0 16px;
+  letter-spacing: 0.3px;
+}
+.seoText {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 26px;
+  margin-bottom: 20px;
+}
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 40px 0;
+  justify-content: space-between;
+}
+.feature {
+  flex: 1;
+  min-width: 240px;
+  max-width: 260px;
+  padding: 28px;
+  border-radius: 12px;
+  background: rgba(51, 65, 85, 0.5);
+  border: 1px solid rgba(100, 116, 139, 0.3);
+}
+.featureIcon {
+  display: block;
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+.featureTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-strong);
+  margin-bottom: 10px;
+}
+.featureText {
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 22px;
+}
+
+@media (max-width: 767px) {
+  .nav {
+    gap: 20px;
+    padding: 0 16px;
+  }
+  .hero {
+    padding: 0 16px 16px;
+  }
+  .bubble {
+    right: -120px;
+    transform: scale(0.9);
+  }
+  .title {
+    font-size: 40px;
+  }
+  .description {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .notes {
+    padding: 20px;
+    margin-left: 8px;
+    margin-right: 8px;
+    width: auto;
+  }
+  .buttons {
+    gap: 12px;
+  }
+  .play {
+    padding: 14px 36px;
+    font-size: 18px;
+  }
+  .instagram {
+    width: 52px;
+    height: 52px;
+  }
+  .seoTitle {
+    font-size: 28px;
+  }
+  .seoSubtitle {
+    font-size: 20px;
+    margin-top: 40px;
+  }
+  .features {
+    gap: 16px;
+  }
+  .feature {
+    max-width: 100%;
+  }
+}
+@media (max-width: 400px) {
+  .bubble {
+    display: none;
+  }
+}

@@ -1,0 +1,43 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 20px 16px;
+  background: var(--surface);
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+.title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+.stars {
+  display: flex;
+}
+.star {
+  padding: 4px;
+  font-size: 32px;
+  line-height: 1.15;
+  color: #475569;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+.star:disabled {
+  cursor: default;
+}
+.filled {
+  color: var(--amber);
+}
+.rated {
+  opacity: 0.8;
+}
+.hover {
+  color: #facc15;
+  opacity: 0.9;
+}
+.submitting {
+  font-size: 10px;
+  color: var(--text-muted);
+  white-space: pre;
+}

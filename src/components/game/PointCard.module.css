@@ -1,0 +1,123 @@
+.wrap {
+  position: relative;
+  padding: 0 2.5px;
+  transition: width 0.45s cubic-bezier(0.25, 1.2, 0.5, 1);
+  flex-shrink: 0;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 16px;
+  border: 2px solid;
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.card:active {
+  opacity: 0.7;
+}
+
+.available {
+  background: rgba(30, 58, 138, 0.3);
+  border-color: rgba(96, 165, 250, 0.5);
+}
+.availableKey {
+  background: rgba(69, 46, 23, 0.4);
+  border-color: rgba(206, 156, 29, 0.5);
+}
+.answered {
+  background: rgba(30, 58, 138, 0.8);
+  border-color: rgba(96, 165, 250, 0.9);
+}
+.answeredKey {
+  background: rgba(120, 83, 15, 0.8);
+  border-color: rgba(251, 191, 36, 0.9);
+}
+
+.badgeWrap {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  z-index: 10;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 23px;
+  height: 25px;
+  border-radius: 7px;
+  background: rgba(96, 165, 250, 0.15);
+}
+
+.badgeKey {
+  background: rgba(251, 191, 36, 0.15);
+}
+
+.pop {
+  animation: pop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+}
+
+.onboarding {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1000;
+  transform: translate(-50%, -150%);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.expanded {
+  padding: 4px;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--text-soft);
+  text-align: center;
+  font-weight: 500;
+  animation: textIn 0.35s ease 0.15s both;
+  overflow: hidden;
+}
+
+@keyframes textIn {
+  from {
+    opacity: 0;
+  }
+}
+
+.expandedAnswered {
+  color: #e0e7ff;
+  font-weight: 600;
+}
+
+.expandedKey {
+  color: #fef3c7;
+}
+
+.indicator {
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  margin-left: -8px;
+  display: flex;
+}

@@ -1,0 +1,222 @@
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 3px solid;
+}
+.won {
+  background: #14532d;
+  border-color: #22c55e;
+}
+.gaveUp {
+  background: #1e3a8a;
+  border-color: #3b82f6;
+}
+.bannerTitle {
+  font-size: 20px;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+.bannerText {
+  font-size: 15px;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: 12px;
+  font-weight: 600;
+  white-space: pre-line;
+}
+.personality {
+  width: 100%;
+  margin: 12px 0;
+  padding: 20px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+}
+.caption {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.personalityName {
+  font-size: 24px;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+.grades {
+  width: 100%;
+  margin: 12px 0;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+}
+.gradesTitle {
+  font-size: 16px;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.gradeRows,
+.modalGradeRows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+.gradeRow,
+.modalGradeRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  font-size: 15px;
+}
+.gradeRow dd,
+.modalGradeRow dd {
+  margin: 0;
+  font-weight: 700;
+}
+.squares {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+}
+.bannerShare {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+}
+
+.modal {
+  position: relative;
+  width: calc(100% - 40px);
+  max-width: 500px;
+  max-height: 85dvh;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+}
+.modalWon {
+  background: #3b8d3e;
+}
+.modalLost {
+  background: #c34c4c;
+}
+.close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  width: 32px;
+  height: 32px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modalScroll {
+  overflow-y: auto;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+}
+.modalTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin: 8px 0;
+}
+.modalPersonality {
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.25);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+.modalCaption {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 12px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.modalName {
+  font-size: 32px;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+.modalGrades {
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.15);
+}
+.modalGradesTitle {
+  font-size: 17px;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 14px;
+  text-align: center;
+}
+.modalGradeRows {
+  gap: 10px;
+}
+.modalGradeRow {
+  font-size: 16px;
+}
+.modalGradeRow dd {
+  font-size: 18px;
+}
+.modalShare {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 24px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.continue {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+}
