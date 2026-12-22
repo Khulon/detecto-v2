@@ -1,0 +1,1227 @@
+[
+  {
+    "publishDate": "2025-12-14",
+    "title": "Guard",
+    "scenario": "Just after sunrise, an employee rushes upstairs and tells his boss, “Don’t take your flight today! I had a dream last night that your plane will crash.” The boss fires him immediately. Why?",
+    "solution": "He’s the night security guard. By saying he “had a dream last night,” he admits he slept during his shift, so the boss fires him for sleeping on duty.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "He is a security guard.",
+        "hint": "He rushed up from the lobby of the building, holding a baton and a flashlight.",
+        "isKeypoint": true
+      },
+      {
+        "point": "He was asleep on duty.",
+        "hint": "What does “I had a dream last night” reveal, given his job?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-15",
+    "title": "Jump",
+    "scenario": "A man jumps out of a 30 floor building, but ends up completely unharmed. How is this possible.",
+    "solution": "He jumped from the first/ ground floor. Since he did not jump much, he did not get hurt.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "He jumped from the first/ ground floor.",
+        "hint": "Not every floor in the building is equally dangerous to jump from.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-16",
+    "title": "Halloween",
+    "scenario": "John leaves his house wearing a mask and carrying an empty bag. An hour later, he comes back with the bag full. What happened?",
+    "solution": "John is a child who went out trick-or-treating on Halloween.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "John is a child",
+        "hint": "John is not as old as you think.",
+        "isKeypoint": false
+      },
+      {
+        "point": "It was Halloween",
+        "hint": "Think about a special day that might explain John's actions.",
+        "isKeypoint": false
+      },
+      {
+        "point": "He was trick-or-treating",
+        "hint": "Think about what he would be doing during this spooky occasion.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-17",
+    "title": "Bartender",
+    "scenario": "A man walks into a bar and asks for a glass of water. The bartender points a gun at him. The man says “Thank you” and leaves. Why?",
+    "solution": "The bartender scared him to cure the man's hiccups.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "The bartender scared the man",
+        "hint": "Think about how you would feel with a gun pointed at you.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The man had hiccups",
+        "hint": "What condition might make someone rush to ask for water?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-18",
+    "title": "Bicycle",
+    "scenario": "A man is found dead in a room, and in front of him lie fifty-three bicycles. What was happening in the room, and what led to his death?",
+    "solution": "The “bicycles” are Bicycle brand playing cards; the man was cheating by adding an extra card, and the other players killed him.",
+    "difficulty": 4,
+    "points": [
+      {
+        "point": "They are Bicycle brand playing cards",
+        "hint": "Consider that “bicycle” might mean something other than a vehicle. Psst… it’s a brand ;).",
+        "isKeypoint": false
+      },
+      {
+        "point": "He was playing cards with others",
+        "hint": "What kind of activity would leave dozens of ‘Bicycles’ on the floor or table.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The man cheated by adding extra card",
+        "hint": "A standard deck of cards only has 52 cards.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-19",
+    "title": "Diver",
+    "scenario": "A man dives for lobsters for a living. One day, he comes face to face with a shark and has no way to defend himself, but remains completely calm. Why?",
+    "solution": "It was the diver’s day off, and he went to visit an aquarium.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "It was the diver’s day off",
+        "hint": "What if today isn’t a usual workday for him?",
+        "isKeypoint": false
+      },
+      {
+        "point": "He was at the aquarium",
+        "hint": "Think about where he might encounter sharks safely.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-20",
+    "title": "Monopoly",
+    "scenario": "A man was pushing his car when he stopped in front of a hotel and knew immediately that he was bankrupt. Why?",
+    "solution": "The man was playing the Monopoly game.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "The man was playing a game",
+        "hint": "Neither the car, hotel or money is real.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The man was playing the Monopoly game",
+        "hint": "It was a board game.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-21",
+    "title": "Shoes",
+    "scenario": "A women buys a new pair of shoes in the morning, and she goes to work that night. She dies at work. How?",
+    "solution": "The new pair of shoes she bought were high heels, which made her taller. Since she works at a circus in the knife throwing act, the man who throws knives at her is used to her regular height. So when he starts throwing knives at her, he hits her by accident.",
+    "difficulty": 5,
+    "points": [
+      {
+        "point": "The shoes were high heels or platform shoes.",
+        "hint": "The new shoes made her taller than usual.",
+        "isKeypoint": false
+      },
+      {
+        "point": "She is in a knife-throwing act.",
+        "hint": "Her job is a dangerous live performance in a circus.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The high heels made her taller, so the knife thrower hit her by accident.",
+        "hint": "How could the difference in height affect the performance?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-22",
+    "title": "Library",
+    "scenario": "A woman walked up to a man behind a counter and handed him a book. He looked at it and said, “That will be $4.” She paid him and walked out without the book. He saw her leave but did not call her back. Why?",
+    "solution": "She was returning an overdue library book.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "She was at a library",
+        "hint": "She was at a place where there were many books.",
+        "isKeypoint": false
+      },
+      {
+        "point": "She was returning an overdue library book",
+        "hint": "Think about why you would have to pay money in a library.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-23",
+    "title": "Beekeeper",
+    "scenario": "A man excitedly tries the new cologne his wife gave him for his birthday. Later, he steps outside but tragically, he was attacked and killed. What attacked the man and why?",
+    "solution": "The man is a beekeeper, and the bees attacked him because they didn’t recognize his new fragrance/ his cologne masked his smell.",
+    "difficulty": 4,
+    "points": [
+      {
+        "point": "The man was attacked by bees.",
+        "hint": "He was attacked by a swarm of flying insects",
+        "isKeypoint": false
+      },
+      {
+        "point": "The man is a beekeeper.",
+        "hint": "Consider the man’s occupation, given that he works closely with the bees.",
+        "isKeypoint": true
+      },
+      {
+        "point": "The bees did not recognize his fragrance.",
+        "hint": "Think about why the bees would attack someone they normally trust.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-24",
+    "title": "Crawl",
+    "scenario": "Three people go into a room. Later, only two of them are seen walking out, yet after a while the room is completely empty. How can that be?",
+    "solution": "The third “person” was a baby who couldn’t walk. The two adults walked out, and the baby crawled out later, so eventually the room was empty.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "The third person was a baby.",
+        "hint": "Consider the age of the third person.",
+        "isKeypoint": true
+      },
+      {
+        "point": "The baby crawled out.",
+        "hint": "The third person still left the room, just not by walking.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-25",
+    "title": "Crime",
+    "scenario": "A detective calls a man and says, “Your wife was murdered. Come to the scene right now.” The man arrives and is immediately arrested. Why?",
+    "solution": "The detective didn’t say where the scene was, but the husband went there anyway. The husband knew the location without being told, which gave him away.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "The husband knew the location without the detective telling him",
+        "hint": "Focus on what information the detective did (or didn’t) give in the phone call.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-26",
+    "title": "Parachute",
+    "scenario": "There is a dead man alone in a field with nothing near him except his backpack. How and why did he die?",
+    "solution": "He jumped out of an aircraft, and the backpack was his parachute that failed to deploy.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "He jumped off an aircraft",
+        "hint": "He died from the violent impact with the ground.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The backpack is a parachute",
+        "hint": "What kind of special backpack will someone jump with.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The parachute bag failed to deploy",
+        "hint": "Why might have happened to the backpack that caused him to die.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-27",
+    "title": "Race",
+    "scenario": "A man fires a gun, and dozens of people immediately start running away. Strangely, nobody is panicking. Why?",
+    "solution": "He fired the starting pistol for a race.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "The man fired the starting pistol for a race",
+        "hint": "Only 1 shot was fired, and the people were anticipating it.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-28",
+    "title": "Birdwatcher",
+    "scenario": "An avid birdwatcher sees a bird in a place he never expected. Minutes later, he dies. How?",
+    "solution": "The birdwatcher was on an airplane. He saw a bird get sucked into the engine and the plane crashed.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "He was on an airplane",
+        "hint": "He wasn’t birdwatching from the ground, he was traveling.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The bird hit the engine",
+        "hint": "How did the bird pose a danger to the airplane?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-29",
+    "title": "Lighthouse",
+    "scenario": "A man wakes up in the middle of the night, walks to the window, and turns off the light. Because he did this, hundreds of people died before morning. Why was the man so important?",
+    "solution": "The man was a lighthouse keeper. By turning off the light, he caused ships to crash into the rocky coast.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "He was a lighthouse keeper",
+        "hint": "What is the man's occupation? (Hint: Most of the people that died were sailors).",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-30",
+    "title": "Hang",
+    "scenario": "A man is found in a room without any windows, with just one door which is locked from the inside. The man is hanging from a ceiling, dead, 4 feet above the floor. The room is completely empty, except for the man and a puddle of water on the floor. How did the man die?",
+    "solution": "The man used a block of ice so that he could hang himself, and then the ice melted into the puddle of water.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "The puddle of water was from a block of ice",
+        "hint": "Think about how the puddle of water could have appeared in the room.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The man stepped on the block of ice to hang himself",
+        "hint": "How could he have reached 4ft above ground?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2025-12-31",
+    "title": "Poison",
+    "scenario": "Two men are each served identical drinks. After taking a few sips, one suddenly dies while the other is completely fine. How could this happen?",
+    "solution": "The poison was in the ice. The man who drank faster survived because the ice hadn’t melted into his drink yet.",
+    "difficulty": 4,
+    "points": [
+      {
+        "point": "The man was poisoned",
+        "hint": "Consider how the man might have died.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The poison was in the ice",
+        "hint": "Where could the poison be hidden in the drink so that it doesn’t take effect immediately?",
+        "isKeypoint": true
+      },
+      {
+        "point": "One drank slower/later than the other",
+        "hint": "Consider how the two men drank differently.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-01",
+    "title": "Snore",
+    "scenario": "Susan is known to snore all the time and everyone hates it. But during your late-night trip today, it makes you panic. What is Susan doing and why does it make you panic?",
+    "solution": "Susan is driving you somewhere, and you’re her passenger. Her snoring means she’s fallen asleep at the wheel, so you panic because you’re in the same moving car with an unconscious driver.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "Susan is driving/ the driver",
+        "hint": "Think about what Susan might be doing that would become dangerous if she fell asleep.",
+        "isKeypoint": true
+      },
+      {
+        "point": "You are the passenger in the car with Susan",
+        "hint": "Why does this make you panic?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-02",
+    "title": "Tightrope",
+    "scenario": "When the music suddenly stopped, she died. What happened?",
+    "solution": "She was a blind/blindfolded tightrope walker. The music helped signal when she reached the platform. When the music stopped suddenly, she stepped off the tightrope early and fell to her death.",
+    "difficulty": 5,
+    "points": [
+      {
+        "point": "The woman is a tightrope walker performer",
+        "hint": "The women’s profession is highly dangerous balancing performance.",
+        "isKeypoint": false
+      },
+      {
+        "point": "She is blind/ blindfolded",
+        "hint": "She is missing one of her senses.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The music signals her arrival to platform/ end of the tightrope",
+        "hint": "What role does the music play in her performance?",
+        "isKeypoint": true
+      },
+      {
+        "point": "She fell off the tightrope",
+        "hint": "What happens if the music suddenly stops?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-03",
+    "title": "Ghost",
+    "scenario": "A mother and her children live in an old mansion. The curtains never open, and visitors always find the house cold and empty. Who are they?",
+    "solution": "They are ghosts haunting the house.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "They are ghosts",
+        "hint": "The chill, silence, and occasional sounds suggest something supernatural.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-04",
+    "title": "Ocean",
+    "scenario": "A man was found dead in a room with a pile of gold and jewels. There is a chandelier on the ceiling and a large open window. What was he doing and how did he die?",
+    "solution": "He was diving inside a sunken ship to steal treasure. He ran out of air and drowned.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "He was diving underwater",
+        "hint": "The man was doing an underwater activity.",
+        "isKeypoint": false
+      },
+      {
+        "point": "He was inside a sunken ship",
+        "hint": "What kind of place underwater would contain rooms and treasure?",
+        "isKeypoint": false
+      },
+      {
+        "point": "He was trying to steal treasure",
+        "hint": "Why would someone be near treasure in such a dangerous place?",
+        "isKeypoint": true
+      },
+      {
+        "point": "He ran out of air",
+        "hint": "What is the main danger of staying underwater too long?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-05",
+    "title": "Grenade",
+    "scenario": "A dying man gives another man a gift. The dying man then dies. Shortly after that, the second man also dies. What was the gift?",
+    "solution": "It was wartime. The second man had shot the first man. Before dying, the first man pulled a grenade and gave it to the shooter as a 'gift.' After the first man died, the grenade exploded and killed the second man.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "The second man shot the first man",
+        "hint": "Consider how the first man might have died in a violent conflict.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The gift was a grenade",
+        "hint": "What 'gift' only becomes dangerous after it leaves the giver’s hand?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-06",
+    "title": "Triplets",
+    "scenario": "Two boys are born to the same mother, on the same day, at the same time, in the same year. However, they are not twins. How is this possible?",
+    "solution": "They are a set of triplets (or quadruplets).",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "They are a set of triplets/ quadruplets",
+        "hint": "They are a big family.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-07",
+    "title": "Hiker",
+    "scenario": "Rangers find a hiker dead beside a cactus in the desert. A torn scrap of paper is stuck to one of the cactus’s spines. What happened?",
+    "solution": "The hiker was lost. To track where he’d been, he stuck scraps of paper to cacti. When he reached a cactus already marked, he realized he was walking in circles. With no water left, he died of dehydration.",
+    "difficulty": 5,
+    "points": [
+      {
+        "point": "He was lost",
+        "hint": "Think about what situation he is in, alone in a vast desert.",
+        "isKeypoint": false
+      },
+      {
+        "point": "He died of dehydration",
+        "hint": "Given the desert and his situation, what killed him?",
+        "isKeypoint": false
+      },
+      {
+        "point": "He used paper to mark his route",
+        "hint": "Why would someone leave paper on a cactus?",
+        "isKeypoint": true
+      },
+      {
+        "point": "He was walking in circles /looped back /back where he started",
+        "hint": "What does it mean to find a cactus already marked by him?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-08",
+    "title": "Elevator",
+    "scenario": "A woman lives on the 30th floor of an apartment building and hates taking the stairs. Every morning, she takes the elevator all the way down to the lobby to go to work. However, when she returns home, she only rides the elevator up to the 20th floor and then walks the rest of the way. Why does she do this?",
+    "solution": "She is short and can only reach the elevator button for the 20th floor. Therefore she takes the elevator to the 20th floor and climbs the stairs up to her apartment on the 30th floor.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "She can only reach the elevator button for the 20th floor.",
+        "hint": "Height does matter (for where you can reach!)",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-09",
+    "title": "Spy (Change hint to its a math dev)",
+    "scenario": "A spy is trying to infiltrate a secret base. He hides and watches the guard at the gate. A soldier walks up. The guard says 'Twelve.' The soldier replies 'Six' and is let in. Another soldier walks up. The guard says 'Six.' The soldier replies 'Three' and is let in. The spy thinks he has the code. He walks up. The guard says 'Ten.' The spy replies 'Five.' The guard immediately shoots him. What should the spy have said?",
+    "solution": "The answer was 'Three.' The code was not half the number; it was the number of letters in the word.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "The code was 'Three'.",
+        "hint": "Could there have been another pattern to the codes?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-10",
+    "title": "Funeral",
+    "scenario": "A girl meets a charming man at her mother’s funeral and immediately falls in love with him. Unfortunately, she forgets to get his phone number. A few days later, she managed to meet him again. What did she do, and how did she meet him again?",
+    "solution": "She murdered her sister in order to create another funeral, in which the man attended.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "She killed her own sister",
+        "hint": "What drastic measure did she commit?",
+        "isKeypoint": true
+      },
+      {
+        "point": "The man attended her sister's funeral",
+        "hint": "They met in a similar setting as their first encounter.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-11",
+    "title": "Smuggling",
+    "scenario": "Every day, a man crosses the border riding a bicycle with two bags of sand. The border guard checks the sand thoroughly but finds nothing, so he waves the man through. This happens for years. The man is definitely a smuggler, but what is he smuggling?",
+    "solution": "He is smuggling bicycles.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "He is smuggling bicycles",
+        "hint": "It has nothing to do with the bags of sand.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-12",
+    "title": "Fire",
+    "scenario": "After a massive forest fire is put out, authorities find a man dressed in a full wet suit, complete with scuba gear and flippers, lying dead in the middle of the scorched forest. He did not die from the fire or smoke inhalation. What was the man doing and how did he die?",
+    "solution": "He was diving in a nearby lake/ river when a firefighting aircraft scooped up water along with him to drop on the fire. He was dropped from the air and died from the fall.",
+    "difficulty": 4,
+    "points": [
+      {
+        "point": "The man was diving in a nearby lake/ river",
+        "hint": "Where was the man scuba diving?",
+        "isKeypoint": false
+      },
+      {
+        "point": "A firefighting aircraft scooped him up with water",
+        "hint": "How do firefighters move large amounts of water to fires quickly?",
+        "isKeypoint": true
+      },
+      {
+        "point": "He died from the fall",
+        "hint": "How did the man die?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-13",
+    "title": "Bald",
+    "scenario": "A man is walking down a city street in a torrential rainstorm. He has no umbrella, no hood, and no hat. His clothes are completely soaked, yet not a single hair on his head gets wet. How is this possible?",
+    "solution": "The man was bald.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "The man was bald",
+        "hint": "The man has not gotten a haircut in many years.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-14",
+    "title": "Holiday",
+    "scenario": "A woman was murdered while on holiday in Hawaii. The police found her husband in New York, asked for some documents and then immediately knew he was the murderer. What were the documents and what gave it away?",
+    "solution": "The documents were the travel documents/ flight booking tickets. The husband had booked two tickets to Hawaii, but only one return ticket for himself, revealing he planned for her not to return.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "It was the flight booking documents/ tickets",
+        "hint": "These documents were important for the trip.",
+        "isKeypoint": true
+      },
+      {
+        "point": "The husband had booked two tickets to Hawaii, but only one return ticket",
+        "hint": "What discrepancy in the document revealed his intention?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-15",
+    "title": "Parrot",
+    "scenario": "A man buys a parrot from a pet shop. The shopkeeper promises that 'This bird repeats every word it hears.' The man takes the bird home and talks to it for hours, but the bird never says a word. The shopkeeper did not lie. Why?",
+    "solution": "The parrot is deaf. It didn't hear a single word.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "The parrot is deaf",
+        "hint": "The parrot has a disability.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-16",
+    "title": "Horses",
+    "scenario": "A king wants to decide which of his two sons will inherit the kingdom. He tells them to race their horses to the city gates; whoever's horse arrives last will become the new king. The sons wander aimlessly for days, unwilling to cross the finish line, until a wise man whispers two words to them. Immediately, they both jump on the horses and race as fast as they can to the city. What did the wise man say?",
+    "solution": "The wise man said: 'Switch horses.' If they are riding the other brother's horse, they want that horse to arrive first so that their own horse arrives last.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "The wise man told them to switch/ swap horses",
+        "hint": "The rule applies to the horse, not the rider.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-17",
+    "title": "Coin (AI risky)",
+    "scenario": "A renowned archaeologist claims to have found an ancient roman-era gold coin that will change history. He shows the press a photo of the coin, which is etched with the date '44 B.C.' The moment the photo is released, he is exposed as a fraud. How did the public know it was fake?",
+    "solution": "An ancient coin minted in 44 B.C. would not be stamped 'B.C.' (Before Christ).",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "An ancient coin would not be stamped 'B.C.'",
+        "hint": "Look closely at the text on the coin.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-18",
+    "title": "Submarine",
+    "scenario": "A captain realizes his ship is sinking and will be underwater in twenty minutes. He does not send an SOS, he does not evacuate the crew, and he calmly sits down to play cards with his first mate. Why?",
+    "solution": "The ship is a submarine. It is just submerging normally.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "The ship is a submarine",
+        "hint": "There are many types of ships.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-19",
+    "title": "Assassin",
+    "scenario": "A wealthy businessman was travelling on a train. He looks across at a poor student sitting opposite him and offered $5,000 to switch seats for the rest of the journey. The student, amazed, agrees immediately and takes the businessman’s seat. Why did the businessman make the offer?",
+    "solution": "There was a hired assassin/ killer on board the train to kill the businessman. The assassin had not seen the businessman's face before and could only identify him by the seat number. The businessman swapped seats with the student and the student was killed by the assassin instead.",
+    "difficulty": 4,
+    "points": [
+      {
+        "point": "There was a killer/ assassin on board",
+        "hint": "There was a dangerous man approaching the train cabin.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The killer identified the businessman by seating/ seat number",
+        "hint": "How did the killer identify his target?",
+        "isKeypoint": false
+      },
+      {
+        "point": "The businessman swapped seats so that the killer would kill the student instead",
+        "hint": "Why would swapping seats help in this dangerous situation?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-20",
+    "title": "Chemist",
+    "scenario": "A man was found murdered in his laboratory. They found a note written by the man just before he died. The note simply reads: '26-3-58.' The police immediately found and arrested the killer. Who was the killer?",
+    "solution": "The killer was Felice. The numbers correspond to the atomic numbers on the Periodic Table of Elements.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "The killer was Felice",
+        "hint": "The man was a chemist.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-21",
+    "title": "Son",
+    "scenario": "A man is staring at a photograph of someone. A friend asks him, 'Who is that in the picture?' The man replies with a riddle: 'Brothers and sisters I have none, but that man's father is my father's son.' Who is in the picture?",
+    "solution": "The picture is of his son.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "It is his son",
+        "hint": "He is the man's direct family.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-22",
+    "title": "Barber (Doesnt work v nicely with AI)",
+    "scenario": "A traveler arrives in a remote town and needs a haircut. Barber A has a perfectly clean shop and a stylish, sharp haircut. Barber B has a messy shop and a terrible, jagged haircut. The traveler immediately chooses to get his hair cut by Barber B. Why?",
+    "solution": "There are only 2 barbers in town and they must cut each other's hair. Barber A’s stylish haircut was actually the work of Barber B. Conversely, Barber B’s terrible haircut was the work of Barber A. The traveler chose Barber B who proved they could do better work.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "Barber B cuts Barber A's hair/ They cut each other's hair",
+        "hint": "There ware only 2 barbers in town.",
+        "isKeypoint": true
+      },
+      {
+        "point": "Barber B cuts hair better/ nicer than Barber A",
+        "hint": "Who cuts the better hair?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-23",
+    "title": "Truck",
+    "scenario": "A truck driver is going down a one-way street the wrong way. A police officer sees him but does not stop him or give him a ticket. Why?",
+    "solution": "The truck driver was walking, not driving his truck.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "The truck driver was walking/ not driving his truck.",
+        "hint": "The truck driver was not working at that time.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-24",
+    "title": "Room",
+    "scenario": "A prisoner is told he must choose one of three rooms for his execution. The first is full of raging fires. The second is full of assassins with loaded guns. The third is full of lions that haven't eaten in three years. Which room is the safest and why?",
+    "solution": "The third room. Lions that haven't eaten in three years are dead.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "The third room",
+        "hint": "No, there's no gimmick... the prisoner did choose one of the 3 rooms.",
+        "isKeypoint": true
+      },
+      {
+        "point": "The lions are dead",
+        "hint": "What happens when an animal is hungry for too long?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-25",
+    "title": "Photograph",
+    "scenario": "A woman shoots her husband. Then she holds him underwater for over a minute. Finally, she hangs him up. Five minutes later, they both go out for a lovely dinner. How is this possible?",
+    "solution": "The woman took a photo of her husband and was developing it in a darkroom.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "The woman was taking/ developing a photo of her husband",
+        "hint": "Focus on 'shoot'. What could the woman be doing?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-26",
+    "title": "Heart",
+    "scenario": "Tom suddenly collapses at work and appears to be having a heart attack. His colleagues are present, yet no one calls for help until he dies. Why?",
+    "solution": "Tom was a theater actor performing on stage. He suffered a real heart attack during a scene in which his character was supposed to be having a heart attack, so everyone thought it was part of the performance.",
+    "difficulty": 4,
+    "points": [
+      {
+        "point": "Tom was a theater actor",
+        "hint": "Tom’s job required him to convincingly become someone else in front of other people.",
+        "isKeypoint": false
+      },
+      {
+        "point": "His character was supposed to be having a heart attack",
+        "hint": "What Tom appeared to be suffering from was not meant to be real.",
+        "isKeypoint": true
+      },
+      {
+        "point": "Everyone thought it was part of the performance",
+        "hint": "Why would no one realize that the situation was real rather than scripted?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-27",
+    "title": "Truck",
+    "scenario": "A large truck is stuck under an overpass. It is wedged tight and is 1 inch too tall to get out. Engineers are debating how to cut into the bridge, but a little girl suggests a simple solution to free the truck. What did she say?",
+    "solution": "The little girl said: 'Let the air out of the tires'.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "Let the air out of the tires",
+        "hint": "Focus on making the truck slightly shorter.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-28",
+    "title": "Glass",
+    "scenario": "A shop owner calls the police claiming he was robbed. He says, 'A thief threw a rock through my display window from the outside and stole the jewelry.' The detective looks at the broken glass on the sidewalk and immediately arrests the owner. Why?",
+    "solution": "The shop owner was lying. If the window had been broken from the outside, the shattered glass would have fallen inside the shop, not onto the sidewalk.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "The glass was outside on the sidewalk",
+        "hint": "Think about where broken glass should land when a window is smashed.",
+        "isKeypoint": true
+      },
+      {
+        "point": "The window was broken from the inside/ owner broke the window",
+        "hint": "Consider what the location of the glass reveals about the direction of the impact.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-29",
+    "title": "Bet",
+    "scenario": "A man bets a bartender he can bite his own left eye. The bartender does not see how it is possible and accepts the bet; the man wins. The man then bets he can bite his right eye. The bartender, knowing that the man isn't blind, accepts and loses again. How?",
+    "solution": "For the first bet, the man has a fake/ prosthetic left eye. He takes it out and bites it. For the second bet, the man takes out his false teeth (dentures) and uses them to bite his right eye (on his face).",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "The man had a fake/ prosthetic left eye",
+        "hint": "Consider if the left eye is actually attached.",
+        "isKeypoint": true
+      },
+      {
+        "point": "The man had fake teeth/ dentures",
+        "hint": "Think about how he could bite the right eye still in his head.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-30",
+    "title": "Chess",
+    "scenario": "Two grandmasters sit down to play chess. They play five games. Each of them wins three games. There are no draws.",
+    "solution": "It was a chess tournament with many players. They were not playing against each other. They were playing against different opponents.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "They were not playing against each other/ playing against different opponents",
+        "hint": "It was a chess tournament with many people.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-01-31",
+    "title": "Goldfish",
+    "scenario": "Romeo and Juliet are found dead on the floor in a bedroom. There is broken glass and spilled water all around them. What happened?",
+    "solution": "Romeo and Juliet are goldfish. Their tank was knocked over and fell.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "They were fishes",
+        "hint": "Romeo and Juliet were not humans.",
+        "isKeypoint": false
+      },
+      {
+        "point": "Their tank got knocked over/ fell.",
+        "hint": "They died from a violent fall.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-02-01",
+    "title": "Hotel robbery (abit risky for AI)",
+    "scenario": "A man is relaxing in his hotel room when he hears a knock at the door. He opens it to find a woman standing there. She looks surprised and says, 'Oh, I am terribly sorry! I thought this was my room.' She then walks away. The man immediately locks the door and calls security to report an attempted robbery. Why was he so sure she was a criminal?",
+    "solution": "You don’t knock on your own hotel room door. If the woman truly believed it was her room, she would have tried to open it with her key card or the handle. Knocking shows she knew it wasn’t her room and was checking whether anyone was inside.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "You don't knock on your own hotel room door.",
+        "hint": "How do people usually try to enter a hotel room they believe is theirs?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-02-02",
+    "title": "Seatbelt",
+    "scenario": "One of Timmy's dearest loved ones binds him to a chair, but Timmy doesn’t mind. Why?",
+    "solution": "Timmy is a child. The chair is a car seat, and his parent is fastening his seatbelt to keep him safe.",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "Timmy is a child.",
+        "hint": "Timmy is very young.",
+        "isKeypoint": false
+      },
+      {
+        "point": "His parents are putting on the seatbelt for him.",
+        "hint": "In what situation does Timmy need to be kept in place for safety?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-02-03",
+    "title": "Untested",
+    "scenario": "Helen never thought that her decision to travel by plane would save her life. Why?",
+    "solution": "Helen had recently undergone surgery and was traveling home by plane. During airport security screening, the metal detector repeatedly went off. Further examination revealed that doctors had accidentally left a metal surgical instrument inside her body. Because it was discovered in time, it was removed and her life was saved.",
+    "difficulty": 5,
+    "points": [
+      {
+        "point": "Helen had surgery/ an operation.",
+        "hint": "Helen wasn’t traveling for leisure, but instead for her health.",
+        "isKeypoint": false
+      },
+      {
+        "point": "Airport security detected metal inside her body",
+        "hint": "She could not seem to get past airport security.",
+        "isKeypoint": true
+      },
+      {
+        "point": "A surgical instrument was left inside her",
+        "hint": "What could it be that caused the metal detector to keep beeping?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-02-04",
+    "title": "Untested",
+    "scenario": "A window cleaner is cleaning a window on the 25th floor of a skyscraper. He slips and falls to the very bottom. He is not wearing a safety harness, and there is nothing to slow his fall, yet he does not suffer a single scratch.",
+    "solution": "He was cleaning the inside of the window.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "He was cleaning the inside of the window.",
+        "hint": "His job is not as dangerous as it seems.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-02-05",
+    "title": "Untested",
+    "scenario": "A serial killer forces his victims to play a deadly game. He presents two identical pills and claims one is poisonous and the other harmless. The victim chooses one pill to swallow, and the killer swallows the remaining pill. The victim always dies, but the killer always survives. How?",
+    "solution": "Both pills are harmless. The poison is in the glass of water the victim uses to swallow their pill. The killer either does not drink water or drinks from a safe source, so only the victim is poisoned.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "Both pills are harmless",
+        "hint": "Consider whether the killer is telling the truth about the pills at all.",
+        "isKeypoint": true
+      },
+      {
+        "point": "The poison is in the victim’s water",
+        "hint": "Think about what else the victim would consume.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-02-06",
+    "title": "Untested",
+    "scenario": "A ship is docked in a deep harbor. There is a ladder on the side of the ship with rungs spaced 1 foot apart. Currently, 3 rungs are visible above the water. The tide rises at a rate of 1 foot per hour. After 3 hours, how many rungs are visible?",
+    "solution": "3 rungs. The ship floats on the water, so as the tide rises, the ship (and the ladder) rises with it.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "3 rungs.",
+        "hint": "The tide does not matter.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-02-07",
+    "title": "Untested",
+    "scenario": "It’s the middle of the night at a roadside motel. A man, who was on a honeymoon, steps outside to his car, then realizes he forgot his room number. He honks the horn several times and, without checking any door numbers, goes straight to the correct room. How did he know which door was his?",
+    "solution": "His wife inside is deaf. The honk woke other guests, who turned on their lights. His room stayed dark, so he picked the only unlit door and went back.",
+    "difficulty": 5,
+    "points": [
+      {
+        "point": "His wife was in the room",
+        "hint": "Who was in his room on a honeymoon?",
+        "isKeypoint": false
+      },
+      {
+        "point": "His wife is deaf",
+        "hint": "What about them matters?",
+        "isKeypoint": false
+      },
+      {
+        "point": "The honk woke the guests up and they turned on their lights",
+        "hint": "At night, what does a sudden loud noise make nearby guests do?",
+        "isKeypoint": false
+      },
+      {
+        "point": "He chose the only room that stayed dark",
+        "hint": "From the parking lot, how could he spot his own door?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-02-08",
+    "title": "Skeleton (Untested)",
+    "scenario": "A young woman takes a photo with her grandfather, but neither realizes their relationship. How is this possible?",
+    "solution": "She’s posing with a skeleton in a lab, unaware that it belonged to her grandfather.",
+    "difficulty": 4,
+    "points": [
+      {
+        "point": "Her grandfather is deceased",
+        "hint": "Someone in the photo is no longer alive.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The girl is in a science lab or classroom",
+        "hint": "Consider where she might be taking the photo, maybe somewhere educational or scientific.",
+        "isKeypoint": false
+      },
+      {
+        "point": "She took a picture with her grandfather’s skeleton",
+        "hint": "Think about how a person who has passed away might still appear in a photo.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-03-02",
+    "title": "Baby",
+    "scenario": "A man and his wife are on the side of the road in their parked car when a stranger suddenly appears in the vehicle. However, they were happy. Why was the couple not alarmed and who was the stranger?",
+    "solution": "The wife gave birth in the car. The stranger is their newborn baby.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "The wife gave birth in the car",
+        "hint": "How does one “appear” into existence?",
+        "isKeypoint": false
+      },
+      {
+        "point": "The stranger was their newborn baby",
+        "hint": "So… who was the ‘stranger’?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-03-03",
+    "title": "Soldier",
+    "scenario": "During a war, a soldier shoots his enemy. Years later, that same enemy stands at the soldier’s funeral and gives a speech of deep gratitude. Why?",
+    "solution": "The soldier shot the enemy in the leg/ feet to stop him from walking into a hidden landmine/ minefield. While the rest of the enemy’s unit was killed by the mines, the injury kept this one man behind and saved his life. He was grateful for the wound because it was the only reason he survived the battle.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "The soldier shot the enemy's leg/ feet.",
+        "hint": "Where would the solder have aimed if he did not intend to kill?",
+        "isKeypoint": false
+      },
+      {
+        "point": "There was a landmine/ minefield ahead.",
+        "hint": "What hidden danger was waiting just a few steps ahead of the enemy?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-03-04",
+    "title": "Baseball",
+    "scenario": "A man is running away from home. He runs a ways, then turns left, runs the same distance and turns left again, runs the same distance and turns left again. When he gets home, there are two masked men waiting for him. What could the man be doing?",
+    "solution": "The man is playing baseball. He has just hit a home run and the \"masked men\" are the catcher and the umpire.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "The man was playing baseball/ hitting a home run.",
+        "hint": "Think of a sport.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-03-05",
+    "title": "Apple",
+    "scenario": "An evil queen offers her stepdaughter an apple. To prove it isn't poisoned, the queen cuts the apple in half, eats one half herself, and gives the other half to the girl. The queen survives, but the girl dies instantly. How?",
+    "solution": "The poison was only coated on one side of the knife blade. When the queen cut the apple, the poison rubbed off onto the girl's half only.",
+    "difficulty": 3,
+    "points": [
+      {
+        "point": "The poison was on the knife",
+        "hint": "The poison was not in the apple.",
+        "isKeypoint": false
+      },
+      {
+        "point": "The poison was only coated on one side of the knife blade.",
+        "hint": "How is it that the poison only rubbed off on one side of the apple?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-03-06",
+    "title": "Snowman",
+    "scenario": "On a sunny spring morning, a man finds a carrot, a scarf, and two pieces of coal in a puddle on his lawn. It hasn't rained in days and no one has visited his yard. Why?",
+    "solution": "The items are the remains of a snowman that was built during the winter. As the weather turned warm for spring, the snow melted into a puddle, leaving only the snowman's accessories—the carrot nose, coal eyes, and scarf—behind on the grass.",
+    "difficulty": 1,
+    "points": [
+      {
+        "point": "It was the remains of a snowman",
+        "hint": "Winter just ended.",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  },
+  {
+    "publishDate": "2026-03-07",
+    "title": "Tire",
+    "scenario": "Four university students party late into the night and miss their final exam the next morning. They come up with a plan. They rub grease and dirt on their clothes and go to the professor's office. 'We are so sorry,' they say. 'We had a flat tire on the way back from a wedding and had to push the car for miles.' The professor listens and says, 'No problem. You can take a re-sit exam tomorrow.' The next day, the students arrive happy and ready. The professor places them in four separate rooms. The exam consists of only one question. They all fail. What was the question?",
+    "solution": "The question was: 'Which tire?' (Since they were lying, they hadn't agreed on a specific tire, so their answers didn't match).",
+    "difficulty": 2,
+    "points": [
+      {
+        "point": "Which tire?",
+        "hint": "The professor already had a hunch that they were lying. What question could he ask to stir confusion amongst the students and prove his point?",
+        "isKeypoint": true
+      }
+    ],
+    "deleted": false
+  }
+]

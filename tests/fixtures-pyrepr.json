@@ -1,0 +1,1 @@
+[["He is a security guard.", "'He is a security guard.'"], ["It's a trap", "\"It's a trap\""], ["She said \"hi\"", "'She said \"hi\"'"], ["Both ' and \"", "'Both \\' and \"'"], ["back\\slash", "'back\\\\slash'"], ["new\nline", "'new\\nline'"], ["tab\there", "'tab\\there'"], ["“curly” ’quotes’", "'“curly” ’quotes’'"], ["é ü 日本", "'é ü 日本'"], ["\u0007bell", "'\\x07bell'"]]
